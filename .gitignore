@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Editor/OS generated files
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.idea/
+.vscode/
+
+# Logs and other temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.sess/
+.session/
+
+# Specific to this project
+/arduino-build/
+/tmp/
